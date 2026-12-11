@@ -1,0 +1,44 @@
+[
+{
+  "directory": "D:/absensi-face-id-cpp/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe -DHAS_OPENCV=1 @CMakeFiles\\absensi_face_id.dir\\includes_CXX.rsp -g -std=c++17 -Wall -Wextra -Wpedantic -pthread -o CMakeFiles\\absensi_face_id.dir\\src\\main.cpp.obj -c D:\\absensi-face-id-cpp\\src\\main.cpp",
+  "file": "D:/absensi-face-id-cpp/src/main.cpp",
+  "output": "CMakeFiles/absensi_face_id.dir/src/main.cpp.obj"
+},
+{
+  "directory": "D:/absensi-face-id-cpp/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe -DHAS_OPENCV=1 @CMakeFiles\\absensi_face_id.dir\\includes_CXX.rsp -g -std=c++17 -Wall -Wextra -Wpedantic -pthread -o CMakeFiles\\absensi_face_id.dir\\src\\Config.cpp.obj -c D:\\absensi-face-id-cpp\\src\\Config.cpp",
+  "file": "D:/absensi-face-id-cpp/src/Config.cpp",
+  "output": "CMakeFiles/absensi_face_id.dir/src/Config.cpp.obj"
+},
+{
+  "directory": "D:/absensi-face-id-cpp/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe -DHAS_OPENCV=1 @CMakeFiles\\absensi_face_id.dir\\includes_CXX.rsp -g -std=c++17 -Wall -Wextra -Wpedantic -pthread -o CMakeFiles\\absensi_face_id.dir\\src\\Logger.cpp.obj -c D:\\absensi-face-id-cpp\\src\\Logger.cpp",
+  "file": "D:/absensi-face-id-cpp/src/Logger.cpp",
+  "output": "CMakeFiles/absensi_face_id.dir/src/Logger.cpp.obj"
+},
+{
+  "directory": "D:/absensi-face-id-cpp/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe -DHAS_OPENCV=1 @CMakeFiles\\absensi_face_id.dir\\includes_CXX.rsp -g -std=c++17 -Wall -Wextra -Wpedantic -pthread -o CMakeFiles\\absensi_face_id.dir\\src\\Database.cpp.obj -c D:\\absensi-face-id-cpp\\src\\Database.cpp",
+  "file": "D:/absensi-face-id-cpp/src/Database.cpp",
+  "output": "CMakeFiles/absensi_face_id.dir/src/Database.cpp.obj"
+},
+{
+  "directory": "D:/absensi-face-id-cpp/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe -DHAS_OPENCV=1 @CMakeFiles\\absensi_face_id.dir\\includes_CXX.rsp -g -std=c++17 -Wall -Wextra -Wpedantic -pthread -o CMakeFiles\\absensi_face_id.dir\\src\\FaceEngine.cpp.obj -c D:\\absensi-face-id-cpp\\src\\FaceEngine.cpp",
+  "file": "D:/absensi-face-id-cpp/src/FaceEngine.cpp",
+  "output": "CMakeFiles/absensi_face_id.dir/src/FaceEngine.cpp.obj"
+},
+{
+  "directory": "D:/absensi-face-id-cpp/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe -DHAS_OPENCV=1 @CMakeFiles\\absensi_face_id.dir\\includes_CXX.rsp -g -std=c++17 -Wall -Wextra -Wpedantic -pthread -o CMakeFiles\\absensi_face_id.dir\\src\\AttendanceService.cpp.obj -c D:\\absensi-face-id-cpp\\src\\AttendanceService.cpp",
+  "file": "D:/absensi-face-id-cpp/src/AttendanceService.cpp",
+  "output": "CMakeFiles/absensi_face_id.dir/src/AttendanceService.cpp.obj"
+},
+{
+  "directory": "D:/absensi-face-id-cpp/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe -DHAS_OPENCV=1 @CMakeFiles\\absensi_face_id.dir\\includes_CXX.rsp -g -std=c++17 -Wall -Wextra -Wpedantic -pthread -o CMakeFiles\\absensi_face_id.dir\\src\\HttpServer.cpp.obj -c D:\\absensi-face-id-cpp\\src\\HttpServer.cpp",
+  "file": "D:/absensi-face-id-cpp/src/HttpServer.cpp",
+  "output": "CMakeFiles/absensi_face_id.dir/src/HttpServer.cpp.obj"
+}
+]

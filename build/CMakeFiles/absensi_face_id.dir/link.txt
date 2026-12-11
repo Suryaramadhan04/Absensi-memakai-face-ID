@@ -1,0 +1,3 @@
+"C:\Program Files\CMake\bin\cmake.exe" -E rm -f CMakeFiles\absensi_face_id.dir/objects.a
+C:\msys64\ucrt64\bin\ar.exe qc CMakeFiles\absensi_face_id.dir/objects.a @CMakeFiles\absensi_face_id.dir\objects1.rsp
+C:\msys64\ucrt64\bin\g++.exe -g -Wl,--whole-archive CMakeFiles\absensi_face_id.dir/objects.a -Wl,--no-whole-archive -o absensi_face_id.exe -Wl,--out-implib,libabsensi_face_id.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles\absensi_face_id.dir\linkLibs.rsp

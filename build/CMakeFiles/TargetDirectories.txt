@@ -1,0 +1,3 @@
+D:/absensi-face-id-cpp/build/CMakeFiles/absensi_face_id.dir
+D:/absensi-face-id-cpp/build/CMakeFiles/edit_cache.dir
+D:/absensi-face-id-cpp/build/CMakeFiles/rebuild_cache.dir
